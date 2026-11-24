@@ -133,6 +133,8 @@ alias 8081="lsof -i :8081 | xargs kill -9 && npm run ios"
 alias 3000="lsof -ti:3000 | xargs kill -9 && npm run dev"
 alias expo="npx expo start --clear"
 alias claude="claude --dangerously-skip-permissions"
+# 두 번째 Anthropic 계정 — 규칙 · 훅 · 스킬 · 메모리는 ~/.claude 그대로, 로그인만 따로(키체인 항목 · ~/.claude/.claude.json)
+alias claude2='CLAUDE_CONFIG_DIR="$HOME/.claude" command claude --dangerously-skip-permissions'
 
 # Custom functions for abbreviated commands
 rebase () {
